@@ -15,7 +15,7 @@
 </header>
 
 <h1>Privatlivspolitik</h1>
-<p class="date">Senest opdateret 7. december 2026</p>
+<p class="date">Senest opdateret 8. december 2026</p>
 
 <p class="lede">Kurven er en delt indkøbsliste. Alt, hvad appen gemmer om dig, er der af én
 grund: at få listen til at virke på tværs af de telefoner, der deler den. Der er ingen
@@ -30,7 +30,8 @@ i USA — det er beskrevet nedenfor.</p>
 <p><b>Uden konto forlader listen aldrig din telefon og dit ur.</b> Du kan bruge Kurven uden at
 logge ind, og så bliver intet af det herunder indsamlet. Det
 gælder først, når du logger ind — for at dele listen i en Circle eller se priser. Varerne fra
-før du loggede ind, flytter med ind på kontoen.</p>
+før du loggede ind, flytter med ind på kontoen. Eneste undtagelse er et stregkodeopslag i Scan,
+som ikke kræver en konto (se Scan nedenfor).</p>
 <p>Alt herunder er knyttet til din konto, bruges udelukkende til appens funktion, og
 <b>intet af det bruges til sporing</b>.</p>
 
@@ -40,22 +41,38 @@ før du loggede ind, flytter med ind på kontoen.</p>
 <tr><td><b>Navn</b></td><td>Vises for de andre i din Circle som “Tilføjet af …”.</td></tr>
 <tr><td><b>Bruger-id</b></td><td>Nøglen til din konto, dit medlemskab af en Circle, og afsenderen på hver ændring.</td></tr>
 <tr><td><b>Enheds-id og push-token</b></td><td>Så en besked når frem til den rigtige telefon eller det rigtige ur.</td></tr>
-<tr><td><b>Placering</b></td><td>Mens appen er åben, læser den din placering (ca. 100 m), så listen kan vælge den butik, du står i. Når en indkøbstur starter og slutter, gemmes placeringen med turen, så du og din Circle kan se, hvor I handlede. Der hentes aldrig placering i baggrunden. <b>Frivillig</b> — appen spørger første gang, du åbner den. Siger du nej, udelades felterne, og resten af appen virker uændret. Du kan ændre det når som helst under Indstillinger → Placering.</td></tr>
+<tr><td><b>Placering</b></td><td>Mens appen er åben, læser den din placering (ca. 100 m), så listen kan vælge den butik, du står i. Når en indkøbstur starter og slutter, gemmes placeringen med turen, så du og din Circle kan se, hvor I handlede. Der hentes aldrig placering i baggrunden. <b>Frivillig:</b> appen spørger første gang, du åbner den. Siger du nej, udelades felterne, og resten af appen virker uændret. Du kan ændre det når som helst under Indstillinger → Placering. Scan bruger den også til at finde butikken, når du scanner en pris (se Scan nedenfor).</td></tr>
 <tr><td><b>Dit indhold</b></td><td>Varer, mængder, noter, butikker, opskrifter, kategorier og “ring hjem”-spørgsmål — det du selv skriver, delt med din Circle.</td></tr>
 <tr><td><b>Billeder af varer</b></td><td>Kun når du selv tilføjer et billede til en vare, med kameraet eller fra dine billeder. Billedet gemmes på vores server og vises for de andre i din Circle sammen med varen.</td></tr>
 <tr><td><b>Problemrapporter</b></td><td>Kun når du selv trykker Send under “Rapportér et problem”: din beskrivelse, de skærmbilleder du vælger, en e-mailadresse hvis du skriver en, samt appens version, telefonens model, iOS-version og sprog. Du ser listen, før den sendes. Rapporten bruges kun til at finde og rette fejlen, og kun du og vi kan se den.</td></tr>
 </table>
 
 <p>Vi indsamler <b>ikke</b> kontakter, helbredsdata, betalingsdata eller reklame-id'er, og
-billeder kun dem, du selv tilføjer til en vare. Der er ingen analyse- eller crash-værktøjer i
-appen: en problemrapport sendes kun, når du selv sender den.</p>
+billeder kun dem, du selv tilføjer til en vare. Billeder, du tager i Scan, forlader aldrig
+telefonen. Der er ingen analyse- eller crash-værktøjer i appen: en problemrapport sendes kun,
+når du selv sender den.</p>
+
+<h2>Scan: kamera, stregkoder og priser</h2>
+<p>Fanen Scan læser et prisskilt, en stregkode eller en bon og lægger prisen på en af dine
+smarte varer. Intet gemmes, før du selv trykker Gem.</p>
+<table>
+<tr><th>Hvad</th><th>Hvordan</th></tr>
+<tr><td><b>Kameraet</b></td><td>Bruges i Scan, når du tager et billede af et prisskilt, en stregkode eller en bon. Siger du nej til kameraet, kan du i stedet vælge et billede, ét ad gangen. Kurven får aldrig adgang til hele dit fotobibliotek.</td></tr>
+<tr><td><b>Billedet</b></td><td>Læses på selve telefonen af AI (Apples Vision). Det sendes aldrig nogen steder hen, hverken til os, til en AI i skyen eller til din Circle, og det gemmes ikke blandt dine billeder. Det findes kun i telefonens hukommelse, mens du ser aflæsningen, og er væk, når du lukker den.</td></tr>
+<tr><td><b>Stregkoder</b></td><td>Kun stregkodens nummer slås op. Telefonen spørger vores server, som spørger Open Food Facts, en åben database over fødevarer, om produktets navn. Open Food Facts får kun nummeret og aldrig noget om dig. Opslaget kræver ingen konto, og telefonen oplyser blot sit sprog, så navnet kommer på dit sprog. Svaret huskes kortvarigt i serverens hukommelse (op til 7 dage) og gemmes ikke.</td></tr>
+<tr><td><b>Placering</b></td><td>Kun hvis du har tilladt placering til Kurven, og kun så længe indstillingen “Find butikken, hvor jeg står” under Indstillinger → Kamera er slået til. Første gang forklarer Kurven det, før iPhone spørger. Telefonen sammenligner din placering med de butikker, hjemmet allerede kender, og vælger den nærmeste inden for 250&nbsp;m. Kun butikkens navn gemmes, aldrig koordinaterne eller hvor du stod. Placeringen læses kun, mens appen er åben, og aldrig for en bon, for butikken står på den.</td></tr>
+<tr><td><b>Priserne</b></td><td>Når du trykker Gem, gemmes disse på vores server i EU: varens navn og stregkode, prisen (og kilo- eller literprisen, hvis skiltet viser den), butikkens navn, dagen, om prisen kom fra et prisskilt, en stregkode eller en bon, og at det var dig, der så den. Er varen ny, oprettes en smart vare med navn og stregkode.</td></tr>
+<tr><td><b>Hvem ser dem</b></td><td>Som standard medlemmerne af dit hjem: de ser prisen, butikken, datoen og hvem der så den, aldrig billedet. Slår du “Hjemmet ser priserne” fra under Indstillinger → Kamera eller på den enkelte pris, ser kun du den. Forlader du et hjem, holder det op med at se dine priser. Slettes et hjem, bliver dets priser dine egne, og ingen andre ser dem. Priserne deles ikke uden for dit hjem.</td></tr>
+<tr><td><b>Hvor længe</b></td><td>I 24 måneder. Ældre priser vises ikke og fjernes af serveren. Du kan fjerne en pris selv: med Fortryd lige efter Gem, eller senere under Indstillinger → Kamera → Mine scannede priser ved at stryge mod venstre.</td></tr>
+<tr><td><b>Sletter du din konto</b></td><td>Alle priser, du har scannet, slettes med den, i alle hjem. De bliver ikke stående med dit navn, som varerne på den delte liste.</td></tr>
+</table>
 
 <div class="note">
   <h3 style="margin-top:0">Når du sletter din konto</h3>
   <p>Du kan slette din konto i appen under <b>Indstillinger → Konto → Slet konto</b>.</p>
   <p>Det sletter din konto hos vores login-udbyder, din e-mailadresse, alle dine enheder og
-  push-tokens, koordinaterne på de ture du har startet eller afsluttet, dine pauser, og dit
-  medlemskab af din Circle.</p>
+  push-tokens, koordinaterne på de ture du har startet eller afsluttet, dine pauser, alle de
+  priser du har scannet, og dit medlemskab af din Circle.</p>
   <p><b>To ting bliver bevidst tilbage:</b> de varer og ændringer, du har skrevet på den delte
   liste, og <b>dit viste navn på dem</b>. Listen er fælles — hvis dine varer forsvandt, ville
   de andre pludselig mangle ting, de stadig skulle købe. Derfor bliver der fortsat stående
@@ -70,7 +87,7 @@ appen: en problemrapport sendes kun, når du selv sender den.</p>
 <table>
 <tr><th>Leverandør</th><th>Rolle</th><th>Hvor</th></tr>
 <tr><td><b>Clerk</b></td><td>Login og kontostyring: e-mail, navn, bruger-id.</td><td><b>USA</b></td></tr>
-<tr><td><b>Microsoft Azure</b></td><td>Server og database — selve listen, dine varer, butikker og placeringer, billeder af varer og problemrapporter.</td><td><b>EU</b> (North Europe)</td></tr>
+<tr><td><b>Microsoft Azure</b></td><td>Server og database: selve listen, dine varer, butikker og placeringer, billeder af varer, priser og problemrapporter.</td><td><b>EU</b> (North Europe)</td></tr>
 <tr><td><b>Apple</b></td><td>Push-beskeder (APNs) og “Log ind med Apple”.</td><td>USA</td></tr>
 <tr><td><b>Google</b></td><td>Kun hvis du vælger at logge ind med Google.</td><td>USA</td></tr>
 </table>
@@ -89,8 +106,9 @@ appen: en problemrapport sendes kun, når du selv sender den.</p>
 </div>
 
 <h2>Hvor længe gemmer vi det</h2>
-<p>Så længe du har en konto. Sletter du kontoen, sker det beskrevet ovenfor med det samme.
-Databasesikkerhedskopier opbevares i 14 dage og overskrives derefter.</p>
+<p>Så længe du har en konto. Priser fra Scan dog højst 24 måneder. Sletter du kontoen, sker det
+beskrevet ovenfor med det samme. Databasesikkerhedskopier opbevares i 14 dage og overskrives
+derefter.</p>
 
 <h2>Dine rettigheder</h2>
 <p>Efter GDPR har du ret til indsigt, berigtigelse, sletning, begrænsning og dataportabilitet.
@@ -115,7 +133,8 @@ til <a href="https://www.datatilsynet.dk">Datatilsynet</a>.</p>
 <p><b>Without an account, your list never leaves your phone and watch.</b> You can use Kurven
 without signing in, and then none of the data below is collected.
 It applies from the moment you sign in — to share the list in a Circle or to see prices. The
-items you had before signing in move into the account.</p>
+items you had before signing in move into the account. The only exception is a barcode lookup in
+Scan, which needs no account (see Scan below).</p>
 <p>Everything below is linked to your account, used solely for app functionality, and
 <b>none of it is used for tracking</b>.</p>
 <table>
@@ -124,19 +143,35 @@ items you had before signing in move into the account.</p>
 <tr><td><b>Name</b></td><td>Shown to others in your Circle as “Added by …”.</td></tr>
 <tr><td><b>User ID</b></td><td>The key to your account, your Circle membership, and the author of each change.</td></tr>
 <tr><td><b>Device ID and push token</b></td><td>So a notification reaches the right phone or watch.</td></tr>
-<tr><td><b>Location</b></td><td>While the app is open it reads your location (about 100&nbsp;m) so the list can pick the shop you are standing in. When a shopping trip starts and ends, the location is saved with the trip, so you and your Circle can see where you shopped. Location is never read in the background. <b>Optional</b> — the app asks the first time you open it. Decline and the fields are simply omitted; everything else works unchanged. Change it any time under Settings → Location.</td></tr>
+<tr><td><b>Location</b></td><td>While the app is open it reads your location (about 100&nbsp;m) so the list can pick the shop you are standing in. When a shopping trip starts and ends, the location is saved with the trip, so you and your Circle can see where you shopped. Location is never read in the background. <b>Optional:</b> the app asks the first time you open it. Decline and the fields are simply omitted; everything else works unchanged. Change it any time under Settings → Location. Scan also uses it to find the shop when you scan a price (see Scan below).</td></tr>
 <tr><td><b>Your content</b></td><td>Items, quantities, notes, shops, recipes, categories and call-home questions — what you type, shared with your Circle.</td></tr>
 <tr><td><b>Item photos</b></td><td>Only when you add a photo to an item yourself, with the camera or from your photos. The photo is stored on our server and shown to the others in your Circle with the item.</td></tr>
 <tr><td><b>Problem reports</b></td><td>Only when you tap Send under “Report a problem”: your description, the screenshots you choose, an email address if you type one, and the app version, phone model, iOS version and language. You see the list before it is sent. A report is used only to find and fix the problem, and only you and we can see it.</td></tr>
 </table>
 <p>We do <b>not</b> collect contacts, health data, payment data or advertising identifiers, and
-photos only when you add one to an item yourself. There are no analytics or crash-reporting
-tools in the app: a problem report is sent only when you send it.</p>
+photos only when you add one to an item yourself. Photos you take in Scan never leave the
+phone. There are no analytics or crash-reporting tools in the app: a problem report is sent
+only when you send it.</p>
+
+<h3>Scan: camera, barcodes and prices</h3>
+<p>The Scan tab reads a shelf label, a barcode or a receipt and puts the price on one of your
+smart items. Nothing is saved until you tap Save.</p>
+<table>
+<tr><th>What</th><th>How</th></tr>
+<tr><td><b>The camera</b></td><td>Used in Scan when you take a photo of a shelf label, a barcode or a receipt. Say no to the camera and you can choose a photo instead, one at a time. Kurven never gets access to your whole photo library.</td></tr>
+<tr><td><b>The photo</b></td><td>Read on the phone itself by AI (Apple's Vision). It is never sent anywhere, not to us, not to an AI in the cloud and not to your Circle, and it is not saved among your photos. It exists only in the phone's memory while you look at the reading, and is gone when you close it.</td></tr>
+<tr><td><b>Barcodes</b></td><td>Only the barcode's number is looked up. The phone asks our server, which asks Open Food Facts, an open food database, for the product's name. Open Food Facts gets only the number and nothing about you. The lookup needs no account, and the phone only tells the server its language, so the name comes in yours. The answer is remembered briefly in the server's memory (up to 7 days) and not stored.</td></tr>
+<tr><td><b>Location</b></td><td>Only if you have allowed location for Kurven, and only while the setting “Find the shop where I am” under Settings → Camera is on. The first time, Kurven explains it before iPhone asks. The phone compares your location with the shops the home already knows and picks the nearest within 250&nbsp;m. Only the shop's name is saved, never the coordinates or where you stood. Location is read only while the app is open, and never for a receipt, because the shop is printed on it.</td></tr>
+<tr><td><b>The prices</b></td><td>When you tap Save, these are stored on our server in the EU: the item's name and barcode, the price (and the price per kilo or litre, if the label shows it), the shop's name, the day, whether the price came from a shelf label, a barcode or a receipt, and that it was you who saw it. If the item is new, a smart item is created with its name and barcode.</td></tr>
+<tr><td><b>Who sees them</b></td><td>By default the members of your home: they see the price, the shop, the date and who saw it, never the photo. Turn off “The home sees the prices” under Settings → Camera, or on a single price, and only you see it. If you leave a home, it stops seeing your prices. If a home is deleted, its prices become your own and nobody else sees them. Prices are not shared outside your home.</td></tr>
+<tr><td><b>How long</b></td><td>24 months. Older prices are not shown and are removed by the server. You can remove a price yourself: with Undo right after Save, or later under Settings → Camera → My scanned prices by swiping left.</td></tr>
+<tr><td><b>If you delete your account</b></td><td>Every price you scanned is deleted with it, in every home. None stays behind under your name, unlike the items on the shared list.</td></tr>
+</table>
 
 <h3>When you delete your account</h3>
 <p>You can delete your account in the app under <b>Settings → Account → Delete account</b>. That
 removes your account at our sign-in provider, your email address, every device and push token,
-the coordinates of trips you started or ended, your pauses, and your Circle membership.</p>
+the coordinates of trips you started or ended, your pauses, every price you scanned, and your Circle membership.</p>
 <p><b>Two things deliberately remain:</b> the items and changes you wrote on the shared list,
 and <b>your display name on them</b>. The list is shared — if your items vanished, everyone else
 would suddenly be missing things they still needed to buy. So “Added 14:32 by Dorte” keeps
@@ -150,7 +185,7 @@ outright — there is nobody left to preserve it for.</p>
 <table>
 <tr><th>Provider</th><th>Role</th><th>Where</th></tr>
 <tr><td><b>Clerk</b></td><td>Sign-in and account management: email, name, user ID.</td><td><b>USA</b></td></tr>
-<tr><td><b>Microsoft Azure</b></td><td>Server and database — the list itself, your items, shops and locations, item photos and problem reports.</td><td><b>EU</b> (North Europe)</td></tr>
+<tr><td><b>Microsoft Azure</b></td><td>Server and database: the list itself, your items, shops and locations, item photos, prices and problem reports.</td><td><b>EU</b> (North Europe)</td></tr>
 <tr><td><b>Apple</b></td><td>Push notifications (APNs) and Sign in with Apple.</td><td>USA</td></tr>
 <tr><td><b>Google</b></td><td>Only if you choose to sign in with Google.</td><td>USA</td></tr>
 </table>
@@ -165,7 +200,7 @@ Google, they also process your sign-in details in the USA under their own terms.
 is needed only for a shared list and for prices.</p>
 
 <h3>Retention, rights, children, changes</h3>
-<p>Data is kept while you have an account. Database backups are retained for 14 days. Under GDPR
+<p>Data is kept while you have an account; prices from Scan at most 24 months. Database backups are retained for 14 days. Under GDPR
 you have rights of access, rectification, erasure, restriction and portability — deletion is
 self-service in the app, everything else by email. You may complain to the Danish Data Protection
 Agency. Kurven is not directed at children under 13. Changes to this policy update the date at
