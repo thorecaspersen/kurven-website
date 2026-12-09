@@ -1,5 +1,7 @@
 # kurven.thore.me
 
+**Kurven has moved to Yumbrella.** Since December 2026 Kurven's app, server and data live in the private YumBrella monorepo, on Yumbrella's server and login, and Kurven is part of the Yumbrella family of kitchen apps at [yumbrella.eu](https://yumbrella.eu). This repo is kept only to serve kurven.thore.me (the privacy policy and support page that Kurven's App Store listing links to) until those links point at yumbrella.eu. Its pages are written in the monorepo (`apps/kurven-website/`) and copied here.
+
 The public site for **Kurven** — landing page, privacy policy and support page.
 
 Served by **GitHub Pages from the `main` branch**. There is no build step and no GitHub
